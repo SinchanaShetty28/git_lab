@@ -1,0 +1,2 @@
+git lab 24 oct 2025 
+learning how to clone in git.
